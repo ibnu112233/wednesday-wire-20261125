@@ -1,0 +1,1 @@
+{"compilerOptions":{"declaration":false,"esModuleInterop":true,"forceConsistentCasingInFileNames":true,"module":"node16","moduleResolution":"node16","outDir":"dist","rootDir":".","skipLibCheck":true,"strict":true,"target":"ES2022"},"include":["index.ts"]}
